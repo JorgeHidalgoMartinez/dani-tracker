@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-22",
-  "checked_at": "2026-11-28T15:40:09+00:00",
+  "checked_at": "2026-11-28T23:45:06+00:00",
   "data_through_jornada": 11,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -30,13 +30,13 @@
       "id": "1176",
       "name": "PERISO CLUB DE FUTBOL 'C'",
       "pos": 2,
-      "pts": 24,
-      "pj": 11,
-      "pg": 7,
+      "pts": 27,
+      "pj": 12,
+      "pg": 8,
       "pe": 3,
       "pp": 1,
-      "gf": 41,
-      "gc": 10
+      "gf": 58,
+      "gc": 12
     },
     {
       "id": "2524",
@@ -151,12 +151,12 @@
       "name": "C.D. VICALVARO 'D'",
       "pos": 12,
       "pts": 17,
-      "pj": 11,
+      "pj": 12,
       "pg": 5,
       "pe": 2,
-      "pp": 4,
+      "pp": 5,
       "gf": 33,
-      "gc": 30
+      "gc": 31
     },
     {
       "id": "10650188",
@@ -171,9 +171,21 @@
       "gc": 35
     },
     {
+      "id": "3365053",
+      "name": "E.D. MORATALAZ 'E'",
+      "pos": 14,
+      "pts": 8,
+      "pj": 12,
+      "pg": 2,
+      "pe": 2,
+      "pp": 8,
+      "gf": 19,
+      "gc": 31
+    },
+    {
       "id": "12234905",
       "name": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
-      "pos": 14,
+      "pos": 15,
       "pts": 6,
       "pj": 11,
       "pg": 1,
@@ -185,7 +197,7 @@
     {
       "id": "300189",
       "name": "UNION DEPORTIVA LA POVEDA",
-      "pos": 15,
+      "pos": 16,
       "pts": 6,
       "pj": 11,
       "pg": 2,
@@ -193,18 +205,6 @@
       "pp": 9,
       "gf": 16,
       "gc": 61
-    },
-    {
-      "id": "3365053",
-      "name": "E.D. MORATALAZ 'E'",
-      "pos": 16,
-      "pts": 5,
-      "pj": 11,
-      "pg": 1,
-      "pe": 2,
-      "pp": 8,
-      "gf": 18,
-      "gc": 31
     },
     {
       "id": "1687",
@@ -223,12 +223,12 @@
       "name": "CDE VALMES C.F.",
       "pos": 18,
       "pts": 0,
-      "pj": 11,
+      "pj": 12,
       "pg": 0,
       "pe": 0,
-      "pp": 11,
-      "gf": 6,
-      "gc": 100
+      "pp": 12,
+      "gf": 8,
+      "gc": 117
     }
   ],
   "fixtures": [
