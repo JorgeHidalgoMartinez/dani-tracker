@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-29",
-  "checked_at": "2026-11-30T00:26:27+00:00",
+  "checked_at": "2026-11-30T19:28:15+00:00",
   "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -1954,8 +1954,8 @@
     },
     {
       "j": 13,
-      "date": "2026-12-13",
-      "time": null,
+      "date": "2026-12-12",
+      "time": "17:00",
       "home": "CLUB UNION DEPORTIVA LOECHES 'A'",
       "away": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
       "home_id": "300188",
