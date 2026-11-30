@@ -1,11 +1,11 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
-  "as_of": "2026-11-22",
-  "checked_at": "2026-11-29T15:41:59+00:00",
-  "data_through_jornada": 11,
+  "as_of": "2026-11-29",
+  "checked_at": "2026-11-30T00:26:27+00:00",
+  "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
-  "consistency_note": "La tabla indica 12 partidos jugados, pero el calendario ofrece 11 marcadores. Se muestran por separado, sin completar el dato ausente.",
+  "consistency_note": "",
   "official": {
     "season_id": 22,
     "game_type_id": 1,
@@ -18,12 +18,12 @@
       "id": "4920197",
       "name": "A.D. ARGANDA C.F.",
       "pos": 1,
-      "pts": 30,
-      "pj": 11,
-      "pg": 10,
+      "pts": 33,
+      "pj": 12,
+      "pg": 11,
       "pe": 0,
       "pp": 1,
-      "gf": 57,
+      "gf": 61,
       "gc": 11
     },
     {
@@ -51,9 +51,21 @@
       "gc": 25
     },
     {
+      "id": "1031208",
+      "name": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
+      "pos": 4,
+      "pts": 23,
+      "pj": 12,
+      "pg": 7,
+      "pe": 2,
+      "pp": 3,
+      "gf": 43,
+      "gc": 19
+    },
+    {
       "id": "6792823",
       "name": "RIVAS FUTBOL CLUB 'C'",
-      "pos": 4,
+      "pos": 5,
       "pts": 23,
       "pj": 12,
       "pg": 7,
@@ -65,7 +77,7 @@
     {
       "id": "348221",
       "name": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
-      "pos": 5,
+      "pos": 6,
       "pts": 22,
       "pj": 12,
       "pg": 7,
@@ -77,19 +89,19 @@
     {
       "id": "304321",
       "name": "C.D. MEJOREÑO 'A'",
-      "pos": 6,
+      "pos": 7,
       "pts": 22,
-      "pj": 11,
+      "pj": 12,
       "pg": 7,
       "pe": 1,
-      "pp": 3,
+      "pp": 4,
       "gf": 36,
-      "gc": 16
+      "gc": 19
     },
     {
       "id": "300188",
       "name": "CLUB UNION DEPORTIVA LOECHES 'A'",
-      "pos": 7,
+      "pos": 8,
       "pts": 21,
       "pj": 12,
       "pg": 7,
@@ -101,7 +113,7 @@
     {
       "id": "17202265",
       "name": "U.D. VELILLA",
-      "pos": 8,
+      "pos": 9,
       "pts": 20,
       "pj": 12,
       "pg": 6,
@@ -111,28 +123,16 @@
       "gc": 19
     },
     {
-      "id": "1031208",
-      "name": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
-      "pos": 9,
-      "pts": 20,
-      "pj": 11,
-      "pg": 6,
-      "pe": 2,
-      "pp": 3,
-      "gf": 40,
-      "gc": 19
-    },
-    {
       "id": "24016264",
       "name": "ESCUELA DE FUTBOL ARGANDA 'C'",
       "pos": 10,
       "pts": 20,
-      "pj": 11,
+      "pj": 12,
       "pg": 6,
       "pe": 2,
-      "pp": 3,
-      "gf": 33,
-      "gc": 27
+      "pp": 4,
+      "gf": 34,
+      "gc": 29
     },
     {
       "id": "1709",
@@ -163,12 +163,12 @@
       "name": "C.D. UNION VALDEBERNARDO 'C'",
       "pos": 13,
       "pts": 12,
-      "pj": 11,
+      "pj": 12,
       "pg": 3,
       "pe": 3,
-      "pp": 5,
+      "pp": 6,
       "gf": 26,
-      "gc": 35
+      "gc": 39
     },
     {
       "id": "12234905",
@@ -210,13 +210,13 @@
       "id": "1687",
       "name": "ADEPO PALOMERAS 'B'",
       "pos": 17,
-      "pts": 3,
-      "pj": 11,
-      "pg": 0,
+      "pts": 6,
+      "pj": 12,
+      "pg": 1,
       "pe": 3,
       "pp": 8,
-      "gf": 16,
-      "gc": 52
+      "gf": 18,
+      "gc": 53
     },
     {
       "id": "13571010",
@@ -360,8 +360,8 @@
       "rival": "UNION DEPORTIVA LA POVEDA",
       "rival_id": "300189",
       "home": false,
-      "gf": null,
-      "gc": null,
+      "gf": 5,
+      "gc": 0,
       "venue": "ARGANDA - LA POVEDA (HA)(HA)"
     },
     {
@@ -1804,8 +1804,8 @@
       "away": "C.D. MEJOREÑO 'A'",
       "home_id": "1031208",
       "away_id": "304321",
-      "hg": null,
-      "ag": null,
+      "hg": 3,
+      "ag": 0,
       "venue": "RIVAS - CASA GRANDE (HA)(HA)"
     },
     {
@@ -1816,8 +1816,8 @@
       "away": "A.D. ARGANDA C.F.",
       "home_id": "10650188",
       "away_id": "4920197",
-      "hg": null,
-      "ag": null,
+      "hg": 0,
+      "ag": 4,
       "venue": "PVO. VALDEBERNARDO (HA)(HA)"
     },
     {
@@ -1828,8 +1828,8 @@
       "away": "CDE VALMES C.F.",
       "home_id": "1176",
       "away_id": "13571010",
-      "hg": null,
-      "ag": null,
+      "hg": 17,
+      "ag": 2,
       "venue": "VICALVARADA (HA)(HA)"
     },
     {
@@ -1840,8 +1840,8 @@
       "away": "E.D. MORATALAZ 'E'",
       "home_id": "15269398",
       "away_id": "3365053",
-      "hg": null,
-      "ag": null,
+      "hg": 0,
+      "ag": 1,
       "venue": "CAMPO VALDEBERNARDO 1 (HA) (HA)"
     },
     {
@@ -1864,8 +1864,8 @@
       "away": "CLUB UNION DEPORTIVA LOECHES 'A'",
       "home_id": "17202265",
       "away_id": "300188",
-      "hg": null,
-      "ag": null,
+      "hg": 1,
+      "ag": 2,
       "venue": "VELILLA DE SAN ANTONIO - PVO. MUNICIPAL (HA)(HA)"
     },
     {
@@ -1876,8 +1876,8 @@
       "away": "ADEPO PALOMERAS 'B'",
       "home_id": "24016264",
       "away_id": "1687",
-      "hg": null,
-      "ag": null,
+      "hg": 1,
+      "ag": 2,
       "venue": "ARGANDA - CIUDAD DEL FUTBOL 1 (HA)(HA)"
     },
     {
@@ -1888,8 +1888,8 @@
       "away": "RIVAS FUTBOL CLUB 'C'",
       "home_id": "300189",
       "away_id": "6792823",
-      "hg": null,
-      "ag": null,
+      "hg": 0,
+      "ag": 5,
       "venue": "ARGANDA - LA POVEDA (HA)(HA)"
     },
     {
@@ -1900,8 +1900,8 @@
       "away": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
       "home_id": "348221",
       "away_id": "12234905",
-      "hg": null,
-      "ag": null,
+      "hg": 2,
+      "ag": 3,
       "venue": "PVO. MORATALAZ (HA)(HA)"
     },
     {
@@ -1919,7 +1919,7 @@
     {
       "j": 13,
       "date": "2026-12-13",
-      "time": null,
+      "time": "12:45",
       "home": "CDE VALMES C.F.",
       "away": "C.D. VICALVARO 'D'",
       "home_id": "13571010",
