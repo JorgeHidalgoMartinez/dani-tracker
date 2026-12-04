@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-29",
-  "checked_at": "2026-12-03T07:45:45+00:00",
+  "checked_at": "2026-12-04T09:44:43+00:00",
   "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -367,7 +367,7 @@
     {
       "j": 13,
       "date": "2026-12-13",
-      "time": null,
+      "time": "09:30",
       "rival": "U.D. VELILLA",
       "rival_id": "17202265",
       "home": true,
@@ -1931,7 +1931,7 @@
     {
       "j": 13,
       "date": "2026-12-13",
-      "time": null,
+      "time": "18:00",
       "home": "ADEPO PALOMERAS 'B'",
       "away": "C.P. SANTA MARIA DEL PILAR 'B'",
       "home_id": "1687",
@@ -2003,7 +2003,7 @@
     {
       "j": 13,
       "date": "2026-12-13",
-      "time": null,
+      "time": "09:30",
       "home": "RIVAS FUTBOL CLUB 'C'",
       "away": "U.D. VELILLA",
       "home_id": "6792823",
