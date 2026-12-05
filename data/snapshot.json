@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-29",
-  "checked_at": "2026-12-04T09:44:43+00:00",
+  "checked_at": "2026-12-05T01:04:11+00:00",
   "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -1907,7 +1907,7 @@
     {
       "j": 13,
       "date": "2026-12-13",
-      "time": null,
+      "time": "16:30",
       "home": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
       "away": "E.D. MORATALAZ 'E'",
       "home_id": "12234905",
