@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-29",
-  "checked_at": "2026-12-06T15:47:11+00:00",
+  "checked_at": "2026-12-07T00:22:04+00:00",
   "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -1966,8 +1966,8 @@
     },
     {
       "j": 13,
-      "date": "2026-12-13",
-      "time": null,
+      "date": "2026-12-12",
+      "time": "16:00",
       "home": "C.D. MEJOREÑO 'A'",
       "away": "C.D. UNION VALDEBERNARDO 'C'",
       "home_id": "304321",
@@ -1990,8 +1990,8 @@
     },
     {
       "j": 13,
-      "date": "2026-12-13",
-      "time": null,
+      "date": "2026-12-12",
+      "time": "17:30",
       "home": "A.D. ARGANDA C.F.",
       "away": "ESCUELA DE FUTBOL ARGANDA 'C'",
       "home_id": "4920197",
