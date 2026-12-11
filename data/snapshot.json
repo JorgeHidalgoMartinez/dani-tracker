@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-29",
-  "checked_at": "2026-12-10T23:03:07+00:00",
+  "checked_at": "2026-12-11T23:43:23+00:00",
   "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -2050,15 +2050,15 @@
     },
     {
       "j": 14,
-      "date": "2026-12-20",
-      "time": null,
+      "date": "2026-12-19",
+      "time": "20:45",
       "home": "C.D. VICALVARO 'D'",
       "away": "A.D. LA MECA DE RIVAS 'A'",
       "home_id": "15269398",
       "away_id": "2524",
       "hg": null,
       "ag": null,
-      "venue": "CAMPO VALDEBERNARDO 1 (HA) (HA)"
+      "venue": "CAMPO VALDEBERNARDO 2 (HA)(HA)"
     },
     {
       "j": 14,
@@ -2195,7 +2195,7 @@
     {
       "j": 15,
       "date": "2027-01-17",
-      "time": null,
+      "time": "13:15",
       "home": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
       "away": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
       "home_id": "348221",
@@ -2411,7 +2411,7 @@
     {
       "j": 17,
       "date": "2027-01-31",
-      "time": null,
+      "time": "09:00",
       "home": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
       "away": "ESCUELA DE FUTBOL ARGANDA 'C'",
       "home_id": "348221",
