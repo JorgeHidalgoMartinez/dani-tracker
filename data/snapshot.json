@@ -1,11 +1,11 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-11-29",
-  "checked_at": "2026-12-12T22:26:35+00:00",
+  "checked_at": "2026-12-13T21:54:06+00:00",
   "data_through_jornada": 12,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
-  "consistency_note": "",
+  "consistency_note": "La tabla indica 13 partidos jugados, pero el calendario ofrece 12 marcadores. Se muestran por separado, sin completar el dato ausente.",
   "official": {
     "season_id": 22,
     "game_type_id": 1,
@@ -30,13 +30,13 @@
       "id": "1176",
       "name": "PERISO CLUB DE FUTBOL 'C'",
       "pos": 2,
-      "pts": 27,
-      "pj": 12,
-      "pg": 8,
+      "pts": 30,
+      "pj": 13,
+      "pg": 9,
       "pe": 3,
       "pp": 1,
-      "gf": 58,
-      "gc": 12
+      "gf": 61,
+      "gc": 14
     },
     {
       "id": "1031208",
@@ -79,24 +79,24 @@
       "name": "A.D. LA MECA DE RIVAS 'A'",
       "pos": 6,
       "pts": 24,
-      "pj": 12,
+      "pj": 13,
       "pg": 8,
       "pe": 0,
-      "pp": 4,
-      "gf": 41,
-      "gc": 25
+      "pp": 5,
+      "gf": 43,
+      "gc": 28
     },
     {
       "id": "6792823",
       "name": "RIVAS FUTBOL CLUB 'C'",
       "pos": 7,
-      "pts": 23,
-      "pj": 12,
+      "pts": 24,
+      "pj": 13,
       "pg": 7,
-      "pe": 2,
+      "pe": 3,
       "pp": 3,
-      "gf": 39,
-      "gc": 20
+      "gf": 41,
+      "gc": 22
     },
     {
       "id": "300188",
@@ -114,13 +114,13 @@
       "id": "17202265",
       "name": "U.D. VELILLA",
       "pos": 9,
-      "pts": 20,
-      "pj": 12,
+      "pts": 21,
+      "pj": 13,
       "pg": 6,
-      "pe": 2,
+      "pe": 3,
       "pp": 4,
-      "gf": 43,
-      "gc": 19
+      "gf": 45,
+      "gc": 21
     },
     {
       "id": "24016264",
@@ -135,33 +135,45 @@
       "gc": 36
     },
     {
-      "id": "1709",
-      "name": "C.P. SANTA MARIA DEL PILAR 'B'",
-      "pos": 11,
-      "pts": 18,
-      "pj": 12,
-      "pg": 6,
-      "pe": 0,
-      "pp": 6,
-      "gf": 28,
-      "gc": 37
-    },
-    {
       "id": "15269398",
       "name": "C.D. VICALVARO 'D'",
-      "pos": 12,
-      "pts": 17,
-      "pj": 12,
-      "pg": 5,
+      "pos": 11,
+      "pts": 20,
+      "pj": 13,
+      "pg": 6,
       "pe": 2,
       "pp": 5,
-      "gf": 33,
+      "gf": 43,
       "gc": 31
+    },
+    {
+      "id": "1709",
+      "name": "C.P. SANTA MARIA DEL PILAR 'B'",
+      "pos": 12,
+      "pts": 18,
+      "pj": 13,
+      "pg": 6,
+      "pe": 0,
+      "pp": 7,
+      "gf": 29,
+      "gc": 39
+    },
+    {
+      "id": "12234905",
+      "name": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
+      "pos": 13,
+      "pts": 12,
+      "pj": 13,
+      "pg": 3,
+      "pe": 3,
+      "pp": 7,
+      "gf": 29,
+      "gc": 36
     },
     {
       "id": "10650188",
       "name": "C.D. UNION VALDEBERNARDO 'C'",
-      "pos": 13,
+      "pos": 14,
       "pts": 12,
       "pj": 13,
       "pg": 3,
@@ -171,33 +183,33 @@
       "gc": 40
     },
     {
-      "id": "12234905",
-      "name": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
-      "pos": 14,
+      "id": "1687",
+      "name": "ADEPO PALOMERAS 'B'",
+      "pos": 15,
       "pts": 9,
-      "pj": 12,
+      "pj": 13,
       "pg": 2,
       "pe": 3,
-      "pp": 7,
-      "gf": 27,
-      "gc": 35
+      "pp": 8,
+      "gf": 20,
+      "gc": 54
     },
     {
       "id": "3365053",
       "name": "E.D. MORATALAZ 'E'",
-      "pos": 15,
+      "pos": 16,
       "pts": 8,
-      "pj": 12,
+      "pj": 13,
       "pg": 2,
       "pe": 2,
-      "pp": 8,
-      "gf": 19,
-      "gc": 31
+      "pp": 9,
+      "gf": 20,
+      "gc": 33
     },
     {
       "id": "300189",
       "name": "UNION DEPORTIVA LA POVEDA",
-      "pos": 16,
+      "pos": 17,
       "pts": 6,
       "pj": 13,
       "pg": 2,
@@ -207,28 +219,16 @@
       "gc": 72
     },
     {
-      "id": "1687",
-      "name": "ADEPO PALOMERAS 'B'",
-      "pos": 17,
-      "pts": 6,
-      "pj": 12,
-      "pg": 1,
-      "pe": 3,
-      "pp": 8,
-      "gf": 18,
-      "gc": 53
-    },
-    {
       "id": "13571010",
       "name": "CDE VALMES C.F.",
       "pos": 18,
       "pts": 0,
-      "pj": 12,
+      "pj": 13,
       "pg": 0,
       "pe": 0,
-      "pp": 12,
+      "pp": 13,
       "gf": 8,
-      "gc": 117
+      "gc": 127
     }
   ],
   "fixtures": [
