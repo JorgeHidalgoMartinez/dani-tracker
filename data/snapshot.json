@@ -1,11 +1,11 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
-  "as_of": "2026-11-29",
-  "checked_at": "2026-12-13T21:54:06+00:00",
-  "data_through_jornada": 12,
+  "as_of": "2026-12-13",
+  "checked_at": "2026-12-15T02:05:15+00:00",
+  "data_through_jornada": 13,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
-  "consistency_note": "La tabla indica 13 partidos jugados, pero el calendario ofrece 12 marcadores. Se muestran por separado, sin completar el dato ausente.",
+  "consistency_note": "",
   "official": {
     "season_id": 22,
     "game_type_id": 1,
@@ -371,14 +371,14 @@
       "rival": "U.D. VELILLA",
       "rival_id": "17202265",
       "home": true,
-      "gf": null,
-      "gc": null,
+      "gf": 2,
+      "gc": 2,
       "venue": "RIVAS - POLÍGONO SANTA ANA (HA)(HA)"
     },
     {
       "j": 14,
-      "date": "2026-12-20",
-      "time": null,
+      "date": "2026-12-19",
+      "time": "18:30",
       "rival": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
       "rival_id": "1031208",
       "home": false,
@@ -1912,8 +1912,8 @@
       "away": "E.D. MORATALAZ 'E'",
       "home_id": "12234905",
       "away_id": "3365053",
-      "hg": null,
-      "ag": null,
+      "hg": 2,
+      "ag": 1,
       "venue": "RIVAS - EL VIVERO (HA)(HA)"
     },
     {
@@ -1924,8 +1924,8 @@
       "away": "C.D. VICALVARO 'D'",
       "home_id": "13571010",
       "away_id": "15269398",
-      "hg": null,
-      "ag": null,
+      "hg": 0,
+      "ag": 10,
       "venue": "VALDILECHA (HA)(HA)"
     },
     {
@@ -1936,8 +1936,8 @@
       "away": "C.P. SANTA MARIA DEL PILAR 'B'",
       "home_id": "1687",
       "away_id": "1709",
-      "hg": null,
-      "ag": null,
+      "hg": 2,
+      "ag": 1,
       "venue": "PVO. PALOMERAS (HA)(HA)"
     },
     {
@@ -1948,8 +1948,8 @@
       "away": "PERISO CLUB DE FUTBOL 'C'",
       "home_id": "2524",
       "away_id": "1176",
-      "hg": null,
-      "ag": null,
+      "hg": 2,
+      "ag": 3,
       "venue": "RIVAS - CERRO TELÉGRAFO (HA)(HA)"
     },
     {
@@ -1960,8 +1960,8 @@
       "away": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
       "home_id": "300188",
       "away_id": "1031208",
-      "hg": null,
-      "ag": null,
+      "hg": 4,
+      "ag": 5,
       "venue": "LOECHES (HA)(HA)"
     },
     {
@@ -1972,8 +1972,8 @@
       "away": "C.D. UNION VALDEBERNARDO 'C'",
       "home_id": "304321",
       "away_id": "10650188",
-      "hg": null,
-      "ag": null,
+      "hg": 1,
+      "ag": 0,
       "venue": "MEJORADA - NUEVO ESTADIO (HA)(HA)"
     },
     {
@@ -1984,8 +1984,8 @@
       "away": "UNION DEPORTIVA LA POVEDA",
       "home_id": "348221",
       "away_id": "300189",
-      "hg": null,
-      "ag": null,
+      "hg": 6,
+      "ag": 2,
       "venue": "PVO. LA ELIPA (HA)(HA)"
     },
     {
@@ -1996,8 +1996,8 @@
       "away": "ESCUELA DE FUTBOL ARGANDA 'C'",
       "home_id": "4920197",
       "away_id": "24016264",
-      "hg": null,
-      "ag": null,
+      "hg": 7,
+      "ag": 2,
       "venue": "ARGANDA - CIUDAD DPTVA. PRINCIPE FELIPE (HA)(HA)"
     },
     {
@@ -2008,14 +2008,14 @@
       "away": "U.D. VELILLA",
       "home_id": "6792823",
       "away_id": "17202265",
-      "hg": null,
-      "ag": null,
+      "hg": 2,
+      "ag": 2,
       "venue": "RIVAS - POLÍGONO SANTA ANA (HA)(HA)"
     },
     {
       "j": 14,
-      "date": "2026-12-20",
-      "time": null,
+      "date": "2026-12-19",
+      "time": "18:30",
       "home": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
       "away": "RIVAS FUTBOL CLUB 'C'",
       "home_id": "1031208",
@@ -2038,8 +2038,8 @@
     },
     {
       "j": 14,
-      "date": "2026-12-20",
-      "time": null,
+      "date": "2026-12-19",
+      "time": "16:00",
       "home": "PERISO CLUB DE FUTBOL 'C'",
       "away": "ADEPO PALOMERAS 'B'",
       "home_id": "1176",
@@ -2075,7 +2075,7 @@
     {
       "j": 14,
       "date": "2026-12-20",
-      "time": null,
+      "time": "17:00",
       "home": "U.D. VELILLA",
       "away": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
       "home_id": "17202265",
@@ -2086,8 +2086,8 @@
     },
     {
       "j": 14,
-      "date": "2026-12-20",
-      "time": null,
+      "date": "2026-12-19",
+      "time": "18:00",
       "home": "ESCUELA DE FUTBOL ARGANDA 'C'",
       "away": "C.D. MEJOREÑO 'A'",
       "home_id": "24016264",
@@ -2099,7 +2099,7 @@
     {
       "j": 14,
       "date": "2026-12-20",
-      "time": null,
+      "time": "11:15",
       "home": "UNION DEPORTIVA LA POVEDA",
       "away": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
       "home_id": "300189",
