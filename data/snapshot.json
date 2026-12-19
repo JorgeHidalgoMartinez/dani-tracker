@@ -1,11 +1,11 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-12-13",
-  "checked_at": "2026-12-19T12:28:55+00:00",
+  "checked_at": "2026-12-19T21:28:14+00:00",
   "data_through_jornada": 13,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
-  "consistency_note": "",
+  "consistency_note": "La tabla indica 14 partidos jugados, pero el calendario ofrece 13 marcadores. Se muestran por separado, sin completar el dato ausente.",
   "official": {
     "season_id": 22,
     "game_type_id": 1,
@@ -30,30 +30,54 @@
       "id": "1176",
       "name": "PERISO CLUB DE FUTBOL 'C'",
       "pos": 2,
-      "pts": 30,
-      "pj": 13,
-      "pg": 9,
+      "pts": 33,
+      "pj": 14,
+      "pg": 10,
       "pe": 3,
       "pp": 1,
-      "gf": 61,
-      "gc": 14
+      "gf": 69,
+      "gc": 15
+    },
+    {
+      "id": "304321",
+      "name": "C.D. MEJOREÑO 'A'",
+      "pos": 3,
+      "pts": 28,
+      "pj": 14,
+      "pg": 9,
+      "pe": 1,
+      "pp": 4,
+      "gf": 41,
+      "gc": 21
     },
     {
       "id": "1031208",
       "name": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
-      "pos": 3,
-      "pts": 26,
-      "pj": 13,
+      "pos": 4,
+      "pts": 27,
+      "pj": 14,
       "pg": 8,
-      "pe": 2,
+      "pe": 3,
       "pp": 3,
-      "gf": 48,
-      "gc": 23
+      "gf": 50,
+      "gc": 25
+    },
+    {
+      "id": "6792823",
+      "name": "RIVAS FUTBOL CLUB 'C'",
+      "pos": 5,
+      "pts": 25,
+      "pj": 14,
+      "pg": 7,
+      "pe": 4,
+      "pp": 3,
+      "gf": 43,
+      "gc": 24
     },
     {
       "id": "348221",
       "name": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
-      "pos": 4,
+      "pos": 6,
       "pts": 25,
       "pj": 13,
       "pg": 8,
@@ -63,21 +87,9 @@
       "gc": 26
     },
     {
-      "id": "304321",
-      "name": "C.D. MEJOREÑO 'A'",
-      "pos": 5,
-      "pts": 25,
-      "pj": 13,
-      "pg": 8,
-      "pe": 1,
-      "pp": 4,
-      "gf": 37,
-      "gc": 19
-    },
-    {
       "id": "2524",
       "name": "A.D. LA MECA DE RIVAS 'A'",
-      "pos": 6,
+      "pos": 7,
       "pts": 24,
       "pj": 13,
       "pg": 8,
@@ -85,18 +97,6 @@
       "pp": 5,
       "gf": 43,
       "gc": 28
-    },
-    {
-      "id": "6792823",
-      "name": "RIVAS FUTBOL CLUB 'C'",
-      "pos": 7,
-      "pts": 24,
-      "pj": 13,
-      "pg": 7,
-      "pe": 3,
-      "pp": 3,
-      "gf": 41,
-      "gc": 22
     },
     {
       "id": "300188",
@@ -127,12 +127,12 @@
       "name": "ESCUELA DE FUTBOL ARGANDA 'C'",
       "pos": 10,
       "pts": 20,
-      "pj": 13,
+      "pj": 14,
       "pg": 6,
       "pe": 2,
-      "pp": 5,
-      "gf": 36,
-      "gc": 36
+      "pp": 6,
+      "gf": 38,
+      "gc": 40
     },
     {
       "id": "15269398",
@@ -187,12 +187,12 @@
       "name": "ADEPO PALOMERAS 'B'",
       "pos": 15,
       "pts": 9,
-      "pj": 13,
+      "pj": 14,
       "pg": 2,
       "pe": 3,
-      "pp": 8,
-      "gf": 20,
-      "gc": 54
+      "pp": 9,
+      "gf": 21,
+      "gc": 62
     },
     {
       "id": "3365053",
