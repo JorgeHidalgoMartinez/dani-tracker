@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-12-13",
-  "checked_at": "2026-12-20T12:34:40+00:00",
+  "checked_at": "2026-12-20T21:45:13+00:00",
   "data_through_jornada": 13,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -39,9 +39,21 @@
       "gc": 15
     },
     {
+      "id": "348221",
+      "name": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
+      "pos": 3,
+      "pts": 28,
+      "pj": 14,
+      "pg": 9,
+      "pe": 1,
+      "pp": 4,
+      "gf": 54,
+      "gc": 27
+    },
+    {
       "id": "304321",
       "name": "C.D. MEJOREÑO 'A'",
-      "pos": 3,
+      "pos": 4,
       "pts": 28,
       "pj": 14,
       "pg": 9,
@@ -53,7 +65,7 @@
     {
       "id": "2524",
       "name": "A.D. LA MECA DE RIVAS 'A'",
-      "pos": 4,
+      "pos": 5,
       "pts": 27,
       "pj": 14,
       "pg": 9,
@@ -65,7 +77,7 @@
     {
       "id": "1031208",
       "name": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
-      "pos": 5,
+      "pos": 6,
       "pts": 27,
       "pj": 14,
       "pg": 8,
@@ -77,7 +89,7 @@
     {
       "id": "6792823",
       "name": "RIVAS FUTBOL CLUB 'C'",
-      "pos": 6,
+      "pos": 7,
       "pts": 25,
       "pj": 14,
       "pg": 7,
@@ -87,40 +99,28 @@
       "gc": 24
     },
     {
-      "id": "348221",
-      "name": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
-      "pos": 7,
-      "pts": 25,
-      "pj": 13,
-      "pg": 8,
-      "pe": 1,
-      "pp": 4,
-      "gf": 50,
-      "gc": 26
-    },
-    {
       "id": "300188",
       "name": "CLUB UNION DEPORTIVA LOECHES 'A'",
       "pos": 8,
-      "pts": 21,
-      "pj": 13,
-      "pg": 7,
+      "pts": 24,
+      "pj": 14,
+      "pg": 8,
       "pe": 0,
       "pp": 6,
-      "gf": 55,
-      "gc": 43
+      "gf": 60,
+      "gc": 47
     },
     {
       "id": "17202265",
       "name": "U.D. VELILLA",
       "pos": 9,
       "pts": 21,
-      "pj": 13,
+      "pj": 14,
       "pg": 6,
       "pe": 3,
-      "pp": 4,
-      "gf": 45,
-      "gc": 21
+      "pp": 5,
+      "gf": 46,
+      "gc": 25
     },
     {
       "id": "24016264",
@@ -175,17 +175,29 @@
       "name": "C.D. UNION VALDEBERNARDO 'C'",
       "pos": 14,
       "pts": 12,
-      "pj": 13,
+      "pj": 14,
       "pg": 3,
       "pe": 3,
-      "pp": 7,
-      "gf": 26,
-      "gc": 40
+      "pp": 8,
+      "gf": 30,
+      "gc": 45
+    },
+    {
+      "id": "3365053",
+      "name": "E.D. MORATALAZ 'E'",
+      "pos": 15,
+      "pts": 9,
+      "pj": 14,
+      "pg": 2,
+      "pe": 3,
+      "pp": 9,
+      "gf": 20,
+      "gc": 33
     },
     {
       "id": "1687",
       "name": "ADEPO PALOMERAS 'B'",
-      "pos": 15,
+      "pos": 16,
       "pts": 9,
       "pj": 14,
       "pg": 2,
@@ -193,18 +205,6 @@
       "pp": 9,
       "gf": 21,
       "gc": 62
-    },
-    {
-      "id": "3365053",
-      "name": "E.D. MORATALAZ 'E'",
-      "pos": 16,
-      "pts": 8,
-      "pj": 13,
-      "pg": 2,
-      "pe": 2,
-      "pp": 9,
-      "gf": 20,
-      "gc": 33
     },
     {
       "id": "300189",
@@ -222,10 +222,10 @@
       "id": "13571010",
       "name": "CDE VALMES C.F.",
       "pos": 18,
-      "pts": 0,
-      "pj": 13,
+      "pts": 1,
+      "pj": 14,
       "pg": 0,
-      "pe": 0,
+      "pe": 1,
       "pp": 13,
       "gf": 8,
       "gc": 127
