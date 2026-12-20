@@ -1,7 +1,7 @@
 {
   "scope": "Primera Juvenil Grupo 9 2026/27; Rivas Fútbol Club C",
   "as_of": "2026-12-13",
-  "checked_at": "2026-12-19T21:28:14+00:00",
+  "checked_at": "2026-12-20T12:34:40+00:00",
   "data_through_jornada": 13,
   "sync_mode": "rffm_calendar_and_standings",
   "status": "Datos agregados del calendario y clasificación de la RFFM; sin información individual automática.",
@@ -18,12 +18,12 @@
       "id": "4920197",
       "name": "A.D. ARGANDA C.F.",
       "pos": 1,
-      "pts": 36,
-      "pj": 13,
-      "pg": 12,
+      "pts": 39,
+      "pj": 14,
+      "pg": 13,
       "pe": 0,
       "pp": 1,
-      "gf": 68,
+      "gf": 72,
       "gc": 13
     },
     {
@@ -51,9 +51,21 @@
       "gc": 21
     },
     {
+      "id": "2524",
+      "name": "A.D. LA MECA DE RIVAS 'A'",
+      "pos": 4,
+      "pts": 27,
+      "pj": 14,
+      "pg": 9,
+      "pe": 0,
+      "pp": 5,
+      "gf": 46,
+      "gc": 30
+    },
+    {
       "id": "1031208",
       "name": "S.A.D. A.D.C. PARQUE SURESTE 'B'",
-      "pos": 4,
+      "pos": 5,
       "pts": 27,
       "pj": 14,
       "pg": 8,
@@ -65,7 +77,7 @@
     {
       "id": "6792823",
       "name": "RIVAS FUTBOL CLUB 'C'",
-      "pos": 5,
+      "pos": 6,
       "pts": 25,
       "pj": 14,
       "pg": 7,
@@ -77,7 +89,7 @@
     {
       "id": "348221",
       "name": "ESC. MPAL. DE FUT. AGUILAS DE MORATALAZ 'A'",
-      "pos": 6,
+      "pos": 7,
       "pts": 25,
       "pj": 13,
       "pg": 8,
@@ -85,18 +97,6 @@
       "pp": 4,
       "gf": 50,
       "gc": 26
-    },
-    {
-      "id": "2524",
-      "name": "A.D. LA MECA DE RIVAS 'A'",
-      "pos": 7,
-      "pts": 24,
-      "pj": 13,
-      "pg": 8,
-      "pe": 0,
-      "pp": 5,
-      "gf": 43,
-      "gc": 28
     },
     {
       "id": "300188",
@@ -139,36 +139,36 @@
       "name": "C.D. VICALVARO 'D'",
       "pos": 11,
       "pts": 20,
-      "pj": 13,
+      "pj": 14,
       "pg": 6,
       "pe": 2,
-      "pp": 5,
-      "gf": 43,
-      "gc": 31
+      "pp": 6,
+      "gf": 45,
+      "gc": 34
     },
     {
       "id": "1709",
       "name": "C.P. SANTA MARIA DEL PILAR 'B'",
       "pos": 12,
       "pts": 18,
-      "pj": 13,
+      "pj": 14,
       "pg": 6,
       "pe": 0,
-      "pp": 7,
+      "pp": 8,
       "gf": 29,
-      "gc": 39
+      "gc": 43
     },
     {
       "id": "12234905",
       "name": "ESCUELA DE FUTBOL. RIVAS VACIAMADRID 'B'",
       "pos": 13,
-      "pts": 12,
-      "pj": 13,
-      "pg": 3,
+      "pts": 15,
+      "pj": 14,
+      "pg": 4,
       "pe": 3,
       "pp": 7,
-      "gf": 29,
-      "gc": 36
+      "gf": 33,
+      "gc": 37
     },
     {
       "id": "10650188",
@@ -211,12 +211,12 @@
       "name": "UNION DEPORTIVA LA POVEDA",
       "pos": 17,
       "pts": 6,
-      "pj": 13,
+      "pj": 14,
       "pg": 2,
       "pe": 0,
-      "pp": 11,
-      "gf": 18,
-      "gc": 72
+      "pp": 12,
+      "gf": 19,
+      "gc": 76
     },
     {
       "id": "13571010",
